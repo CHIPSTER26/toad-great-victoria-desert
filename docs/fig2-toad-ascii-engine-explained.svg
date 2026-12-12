@@ -1,0 +1,97 @@
+<svg viewBox="0 0 1112 470" width="1112" height="470" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto;background:#ffffff;border:2px solid #241f1a;border-radius:8px;">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#241f1a"/>
+    </marker>
+  </defs>
+
+  <text x="26" y="34" font-family="Gaegu, cursive" font-size="20" font-weight="700" fill="#574e44">HOW TEXT BECOMES A LIVING 3D WORLD (ZERO IMAGES, ZERO 3D LIBRARIES)</text>
+
+  <!-- Step 1 -->
+  <rect x="26" y="52" width="245" height="248" rx="8" fill="#f6ebd5" stroke="#241f1a" stroke-width="2"/>
+  <text x="42" y="78" font-family="Gaegu, cursive" font-size="16" font-weight="700" fill="#855e14">Step 01 · Invisible Shapes</text>
+  <text x="42" y="102" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Shapes Made of Math</text>
+  <text x="42" y="124" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Instead of loading heavy 3D files,</text>
+  <text x="42" y="141" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">every object is a simple distance</text>
+  <text x="42" y="158" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">rule: spheres for Toad’s cap,</text>
+  <text x="42" y="175" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">cylinders for pipes, cones for cacti.</text>
+
+  <rect x="42" y="194" width="213" height="88" rx="6" fill="#0f161e" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="148" y="216" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#e7eef5">Toad Cap = Ellipsoid</text>
+  <text x="148" y="234" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#c76b57">5 Spots = Spheres</text>
+  <text x="148" y="252" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#86ab8e">Pipe &amp; Cactus = Cylinders</text>
+  <text x="148" y="270" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#e8be5a">Desert = Wave Formula</text>
+
+  <line x1="271" y1="176" x2="296" y2="176" stroke="#241f1a" stroke-width="2" marker-end="url(#arr2)"/>
+
+  <!-- Step 2 -->
+  <rect x="298" y="52" width="245" height="248" rx="8" fill="#e5ece3" stroke="#241f1a" stroke-width="2"/>
+  <text x="314" y="78" font-family="Gaegu, cursive" font-size="16" font-weight="700" fill="#3f6647">Step 02 · Light into Letters</text>
+  <text x="314" y="102" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Typewriter Shading</text>
+  <text x="314" y="124" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">For every character slot on screen,</text>
+  <text x="314" y="141" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">a virtual sunbeam checks how bright</text>
+  <text x="314" y="158" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">that spot is—and picks a character</text>
+  <text x="314" y="175" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">whose ink density matches.</text>
+
+  <rect x="314" y="194" width="213" height="88" rx="6" fill="#0f161e" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="420" y="218" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.2" fill="#9fb1c4">Dark  . : - = + * # % @  Bright</text>
+  <text x="420" y="242" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#86ab8e">Sand shadows  ->  .  :</text>
+  <text x="420" y="260" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#e8be5a">Sunlit cap    ->  #  %</text>
+  <text x="420" y="276" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#e7eef5">Crisp outline ->  /  |  \</text>
+
+  <line x1="543" y1="176" x2="568" y2="176" stroke="#241f1a" stroke-width="2" marker-end="url(#arr2)"/>
+
+  <!-- Step 3 -->
+  <rect x="570" y="52" width="245" height="248" rx="8" fill="#f4e5de" stroke="#241f1a" stroke-width="2"/>
+  <text x="586" y="78" font-family="Gaegu, cursive" font-size="16" font-weight="700" fill="#9f4936">Step 03 · Palette Ramps</text>
+  <text x="586" y="102" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Outback Color Swatches</text>
+  <text x="586" y="124" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Each material gets 6 brightness</text>
+  <text x="586" y="141" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">shades painted directly onto plain</text>
+  <text x="586" y="158" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">text spans inside one &lt;pre&gt; grid—</text>
+  <text x="586" y="175" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">giving Toad 3D depth with zero PNGs.</text>
+
+  <!-- Mini Swatches -->
+  <rect x="586" y="194" width="213" height="88" rx="6" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <rect x="598" y="206" width="28" height="20" rx="3" fill="#fbf8f3" stroke="#241f1a"/>
+  <rect x="631" y="206" width="28" height="20" rx="3" fill="#e63b2e" stroke="#241f1a"/>
+  <rect x="664" y="206" width="28" height="20" rx="3" fill="#2d6be4" stroke="#241f1a"/>
+  <rect x="697" y="206" width="28" height="20" rx="3" fill="#34c94b" stroke="#241f1a"/>
+  <rect x="730" y="206" width="28" height="20" rx="3" fill="#c76b57" stroke="#241f1a"/>
+  <rect x="763" y="206" width="28" height="20" rx="3" fill="#e8be5a" stroke="#241f1a"/>
+  <text x="692" y="248" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="11.5" font-weight="700" fill="#241f1a">Toad · Pipe · Rocks · Sand</text>
+  <text x="692" y="267" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.8" fill="#574e44">6 shades × material = instant depth</text>
+
+  <line x1="815" y1="176" x2="840" y2="176" stroke="#241f1a" stroke-width="2" marker-end="url(#arr2)"/>
+
+  <!-- Step 4 -->
+  <rect x="842" y="52" width="244" height="248" rx="8" fill="#f1ebe0" stroke="#241f1a" stroke-width="2"/>
+  <text x="858" y="78" font-family="Gaegu, cursive" font-size="16" font-weight="700" fill="#241f1a">Step 04 · Live 3D Output</text>
+  <text x="858" y="102" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">One Self-Contained File</text>
+  <text x="858" y="124" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">60 frames per second inside a</text>
+  <text x="858" y="141" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">single HTML file (~36 KB total)—</text>
+  <text x="858" y="158" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">hundreds of times lighter than a</text>
+  <text x="858" y="175" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">typical modern web game bundle.</text>
+
+  <rect x="858" y="194" width="212" height="88" rx="6" fill="#0f161e" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="964" y="216" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#e63b2e">  /==@@@@@==\   </text>
+  <text x="964" y="232" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#fbf8f3"> |@@  o o  @@|  </text>
+  <text x="964" y="248" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#2d6be4">  \==|###|==/   </text>
+  <text x="964" y="264" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#86ab8e">   [|||||]      </text>
+  <text x="964" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#e8be5a">..::GREAT VICTORIA::..</text>
+
+  <!-- EXECUTIVE TAKEAWAY STRIP -->
+  <rect x="26" y="324" width="1060" height="122" rx="8" fill="#faf2e2" stroke="#241f1a" stroke-width="2"/>
+  <text x="48" y="354" font-family="Hanken Grotesk, sans-serif" font-size="16" font-weight="800" fill="#241f1a">Why This Matters to Business &amp; Product Leaders</text>
+
+  <rect x="48" y="370" width="320" height="58" rx="6" fill="#ffffff" stroke="#c2b7a8" stroke-width="1.5"/>
+  <text x="64" y="393" font-family="Hanken Grotesk, sans-serif" font-size="13.5" font-weight="800" fill="#3f6647">Zero Infrastructure Footprint</text>
+  <text x="64" y="413" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">1 file (~36 KB), 0 CDNs, 0 third-party risk.</text>
+
+  <rect x="394" y="370" width="320" height="58" rx="6" fill="#ffffff" stroke="#c2b7a8" stroke-width="1.5"/>
+  <text x="410" y="393" font-family="Hanken Grotesk, sans-serif" font-size="13.5" font-weight="800" fill="#855e14">Instant Brand Memorability</text>
+  <text x="410" y="413" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">Unusual craft stands out from cookie-cutter sites.</text>
+
+  <rect x="740" y="370" width="324" height="58" rx="6" fill="#ffffff" stroke="#c2b7a8" stroke-width="1.5"/>
+  <text x="756" y="393" font-family="Hanken Grotesk, sans-serif" font-size="13.5" font-weight="800" fill="#9f4936">Runs Anywhere Forever</text>
+  <text x="756" y="413" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">No framework churn, no broken assets in 5 years.</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg viewBox="0 0 1112 520" width="1112" height="520" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto;background:#ffffff;border:2px solid #241f1a;border-radius:8px;">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#241f1a"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#3f6647"/>
+    </marker>
+    <marker id="arr-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#9f4936"/>
+    </marker>
+  </defs>
+
+  <!-- TOP BAND: 4-STAGE UX/UI DESIGN & ENGINEERING PROCESS -->
+  <text x="26" y="34" font-family="Gaegu, cursive" font-size="20" font-weight="700" fill="#574e44">PART A · DESIGNER + ENGINEER WORKFLOW (DOUBLE-DIAMOND METHODOLOGY)</text>
+
+  <!-- Stage 1 -->
+  <rect x="26" y="48" width="242" height="162" rx="8" fill="#f6ebd5" stroke="#241f1a" stroke-width="2"/>
+  <rect x="40" y="62" width="84" height="22" rx="4" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="82" y="77" text-anchor="middle" font-family="Gaegu, cursive" font-size="15" font-weight="700" fill="#241f1a">01 Discover</text>
+  <text x="40" y="106" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Constraint as Feature</text>
+  <text x="40" y="128" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Zero downloads, zero images,</text>
+  <text x="40" y="146" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">zero install friction. Every</text>
+  <text x="40" y="164" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">pixel is plain keyboard text</text>
+  <text x="40" y="182" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">running instantly in a browser.</text>
+
+  <line x1="268" y1="129" x2="296" y2="129" stroke="#241f1a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 2 -->
+  <rect x="298" y="48" width="242" height="162" rx="8" fill="#e5ece3" stroke="#241f1a" stroke-width="2"/>
+  <rect x="312" y="62" width="66" height="22" rx="4" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="345" y="77" text-anchor="middle" font-family="Gaegu, cursive" font-size="15" font-weight="700" fill="#3f6647">02 Define</text>
+  <text x="312" y="106" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Fairness &amp; Pacing</text>
+  <text x="312" y="128" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">No cheap pit traps or sudden</text>
+  <text x="312" y="146" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">ambushes: flat desert trail,</text>
+  <text x="312" y="164" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">3–5s random obstacle gaps,</text>
+  <text x="312" y="182" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">3–20 km/h speed control.</text>
+
+  <line x1="540" y1="129" x2="568" y2="129" stroke="#241f1a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 3 -->
+  <rect x="570" y="48" width="242" height="162" rx="8" fill="#f4e5de" stroke="#241f1a" stroke-width="2"/>
+  <rect x="584" y="62" width="66" height="22" rx="4" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="617" y="77" text-anchor="middle" font-family="Gaegu, cursive" font-size="15" font-weight="700" fill="#9f4936">03 Design</text>
+  <text x="584" y="106" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Forgiving UX Loop</text>
+  <text x="584" y="128" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Hitting a pipe, lizard, rock,</text>
+  <text x="584" y="146" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">or cactus pauses Toad with</text>
+  <text x="584" y="164" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">a clear prompt instead of</text>
+  <text x="584" y="182" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">erasing progress via "Game Over."</text>
+
+  <line x1="812" y1="129" x2="840" y2="129" stroke="#241f1a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 4 -->
+  <rect x="842" y="48" width="244" height="162" rx="8" fill="#f1ebe0" stroke="#241f1a" stroke-width="2"/>
+  <rect x="856" y="62" width="66" height="22" rx="4" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="889" y="77" text-anchor="middle" font-family="Gaegu, cursive" font-size="15" font-weight="700" fill="#241f1a">04 Ship</text>
+  <text x="856" y="106" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Tactile 3D Freedom</text>
+  <text x="856" y="128" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Drag to inspect Toad 360°,</text>
+  <text x="856" y="146" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Shift+Scroll to zoom, idle</text>
+  <text x="856" y="164" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">auto-return camera, and</text>
+  <text x="856" y="182" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">embeddable on cshuang.net.</text>
+
+  <!-- DIVIDER -->
+  <line x1="26" y1="234" x2="1086" y2="234" stroke="#c2b7a8" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- BOTTOM BAND: INTERACTIVE GAMEPLAY LOOP & ERGONOMIC CONTROLS -->
+  <text x="26" y="264" font-family="Gaegu, cursive" font-size="20" font-weight="700" fill="#574e44">PART B · PLAYER JOURNEY &amp; ERGONOMIC CONTROL MAP (NO FRUSTRATION LOOP)</text>
+
+  <!-- Left: State Flow -->
+  <rect x="26" y="282" width="668" height="214" rx="8" fill="#fbf8f3" stroke="#241f1a" stroke-width="2"/>
+
+  <!-- Node: Run -->
+  <rect x="46" y="314" width="166" height="92" rx="8" fill="#e5ece3" stroke="#3f6647" stroke-width="2"/>
+  <text x="129" y="342" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="14.5" font-weight="800" fill="#241f1a">1. Desert Cruise</text>
+  <text x="129" y="362" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">Toad runs 3–20 km/h</text>
+  <text x="129" y="379" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">Flat trail · Zero holes</text>
+  <text x="129" y="396" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#3f6647">3–5s random gap</text>
+
+  <line x1="212" y1="360" x2="254" y2="360" stroke="#9f4936" stroke-width="2" marker-end="url(#arr-pink)"/>
+  <text x="233" y="349" text-anchor="middle" font-family="Gaegu, cursive" font-size="14" font-weight="700" fill="#9f4936">if hit</text>
+
+  <!-- Node: Hit-Stop Alert -->
+  <rect x="256" y="314" width="194" height="92" rx="8" fill="#f4e5de" stroke="#c76b57" stroke-width="2"/>
+  <text x="353" y="342" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="14.5" font-weight="800" fill="#9f4936">2. Gentle Pause</text>
+  <text x="353" y="362" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#241f1a">Toad stops at obstacle</text>
+  <text x="353" y="379" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.8" font-weight="800" fill="#9f4936">PRESS [SPACE] TO HOP</text>
+  <text x="353" y="396" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="11.5" fill="#574e44">No punishing reset</text>
+
+  <line x1="450" y1="360" x2="492" y2="360" stroke="#3f6647" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="471" y="349" text-anchor="middle" font-family="Gaegu, cursive" font-size="14" font-weight="700" fill="#3f6647">Space</text>
+
+  <!-- Node: Vault & Resume -->
+  <rect x="494" y="314" width="178" height="92" rx="8" fill="#f6ebd5" stroke="#241f1a" stroke-width="2"/>
+  <text x="583" y="342" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="14.5" font-weight="800" fill="#241f1a">3. Vault &amp; Score</text>
+  <text x="583" y="362" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">Toad arcs cleanly over</text>
+  <text x="583" y="379" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44">pipe, lizard, rock, cactus</text>
+  <text x="583" y="396" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#855e14">+1 CLEARED · RESUME</text>
+
+  <!-- Return loop arc -->
+  <path d="M 583 406 L 583 442 L 129 442 L 129 408" fill="none" stroke="#3f6647" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-teal)"/>
+  <rect x="266" y="429" width="180" height="24" rx="4" fill="#fbf8f3"/>
+  <text x="356" y="445" text-anchor="middle" font-family="Gaegu, cursive" font-size="15.5" font-weight="700" fill="#3f6647">Next obstacle in 3–5 seconds</text>
+
+  <text x="46" y="478" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#574e44"><tspan font-weight="800" fill="#241f1a">Obstacle Roster:</tspan>  Green Warp Pipe  ·  Australian Thorny-Devil Lizard  ·  Red Sandstone Rocks  ·  Outback Cactus</text>
+
+  <!-- Right: Controls Card -->
+  <rect x="714" y="282" width="372" height="214" rx="8" fill="#faf2e2" stroke="#241f1a" stroke-width="2"/>
+  <text x="734" y="312" font-family="Hanken Grotesk, sans-serif" font-size="15.5" font-weight="800" fill="#241f1a">Intuitive 4-Input Controls</text>
+
+  <rect x="734" y="328" width="112" height="28" rx="5" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="790" y="346" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#241f1a">Drag</text>
+  <text x="860" y="346" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Orbit 3D camera (auto-returns)</text>
+
+  <rect x="734" y="366" width="112" height="28" rx="5" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="790" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#241f1a">Scroll / Up / Dn</text>
+  <text x="860" y="384" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Set speed (3 – 20 km/hour)</text>
+
+  <rect x="734" y="404" width="112" height="28" rx="5" fill="#ffffff" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="790" y="422" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#241f1a">Shift + Scroll</text>
+  <text x="860" y="422" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#574e44">Zoom camera in / out</text>
+
+  <rect x="734" y="442" width="112" height="28" rx="5" fill="#e5ece3" stroke="#241f1a" stroke-width="1.5"/>
+  <text x="790" y="460" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#241f1a">Space</text>
+  <text x="860" y="460" font-family="Hanken Grotesk, sans-serif" font-size="12.5" font-weight="700" fill="#241f1a">Hop over obstacle / resume</text>
+</svg>
